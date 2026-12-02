@@ -3,9 +3,9 @@
 import json, pathlib, sys
 root = pathlib.Path(__file__).resolve().parents[1]
 choices = json.loads((root / 'data/variants.json').read_text(encoding='utf-8'))
-if len(sys.argv) != 2 or sys.argv[1] not in {v['variant'] for v in choices}:
+if len(sys.argv) != 2 or sys.argv[1] not in {v['variant'] for v in choices if not v.get('reserve',False)}:
     print('Использование: python3 scripts/select_variant.py 1.1')
-    print('Доступные варианты:', ', '.join(v['variant'] for v in choices))
+    print('Доступные варианты:', ', '.join(v['variant'] for v in choices if not v.get('reserve',False)))
     sys.exit(2)
 variant = next(x for x in choices if x['variant'] == sys.argv[1])
 for k in ('company', 'unit', 'unit_code'):
