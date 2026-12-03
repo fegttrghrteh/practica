@@ -55,3 +55,6 @@ curl -i http://127.0.0.1:8080/api/health
 - В PowerShell `curl` может работать иначе, чем в Bash; используйте `curl.exe` для единообразия.
 
 Никаких публичных портов для занятий не требуется. Если установка не разрешена на компьютере, используйте Codespaces.
+
+
+**После установки:** [основные команды Docker](DOCKER_ОСНОВЫ_И_CLI.md) → [первый Dockerfile](DOCKERFILE_ПЕРВЫЙ_ОБРАЗ.md) → [Docker Compose](DOCKER_COMPOSE_С_НУЛЯ.md).

@@ -15,7 +15,10 @@
 | Тема | Файл |
 |---|---|
 | Как компоненты соединены | [Карта архитектуры](guides/КАРТА_АРХИТЕКТУРЫ.md) |
-| Первое знакомство с контейнерами | [Docker и Compose пошагово](guides/DOCKER_COMPOSE_С_НУЛЯ.md) |
+| Docker: самое начало | [Контейнеризация, Docker Hub, pull/run/exec/stop, Docker CLI](guides/DOCKER_ОСНОВЫ_И_CLI.md) |
+| Свой первый Dockerfile | [FROM, WORKDIR, COPY, RUN, CMD и ENTRYPOINT](guides/DOCKERFILE_ПЕРВЫЙ_ОБРАЗ.md) и [пример](examples/dockerfile-hello/) |
+| Список команд Docker | [Шпаргалка CLI](guides/DOCKER_ШПАРГАЛКА.md) |
+| После знакомства с образами | [Docker Compose и запуск стенда](guides/DOCKER_COMPOSE_С_НУЛЯ.md) |
 | Docker на Windows | [Установка и работа на Windows](guides/DOCKER_WINDOWS.md) |
 | Docker на Linux | [Установка и работа на Linux](guides/DOCKER_LINUX.md) |
 | Docker на macOS | [Установка и работа на macOS](guides/DOCKER_MACOS.md) |

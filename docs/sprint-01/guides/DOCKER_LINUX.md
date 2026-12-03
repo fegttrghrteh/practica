@@ -49,3 +49,6 @@ curl -i http://127.0.0.1:8080/api/health
 - Проблемы с SELinux/AppArmor, rootless Docker, правами томов — отдельные темы; не отключайте защитные механизмы без диагностики.
 
 Не выполняйте `docker compose down -v`, если важны данные PostgreSQL. [Объяснение томов и команд](DOCKER_COMPOSE_С_НУЛЯ.md).
+
+
+**После установки:** [основные команды Docker](DOCKER_ОСНОВЫ_И_CLI.md) → [первый Dockerfile](DOCKERFILE_ПЕРВЫЙ_ОБРАЗ.md) → [Docker Compose](DOCKER_COMPOSE_С_НУЛЯ.md).
