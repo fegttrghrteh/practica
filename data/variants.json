@@ -37,7 +37,8 @@
     "unit": "Магазин №5",
     "unit_code": "TS-15",
     "folder": "variants/techstore/1-5",
-    "company_number": "1"
+    "company_number": "1",
+    "reserve": true
   },
   {
     "variant": "2.1",
@@ -109,6 +110,14 @@
     "unit": "Сервисный участок №4",
     "unit_code": "SP-34",
     "folder": "variants/servicepro/3-4",
+    "company_number": "3"
+  },
+  {
+    "variant": "3.5",
+    "company": "ServicePro",
+    "unit": "Сервисный участок №5",
+    "unit_code": "SP-35",
+    "folder": "variants/servicepro/3-5",
     "company_number": "3"
   }
 ]
