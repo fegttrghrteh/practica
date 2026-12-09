@@ -28,14 +28,8 @@
     sudo -u s2operator bash -c 'echo test >> /opt/pm01-s2/status.txt'  # exit=0
     sudo -u s2guest cat /opt/pm01-s2/status.txt           # Permission denied, exit=1
     sudo -u s2guest bash -c 'echo test >> /opt/pm01-s2/status.txt'     # Permission denied, exit=1
-
-## ACL
-
-    sudo setfacl -m u:s2guest:r-- /opt/pm01-s2/status.txt
-    getfacl /opt/pm01-s2/status.txt                       # user:s2guest:r--
-    sudo -u s2guest cat /opt/pm01-s2/status.txt           # unit=SP-32, exit=0
-    sudo setfacl -x u:s2guest /opt/pm01-s2/status.txt
-    sudo -u s2guest cat /opt/pm01-s2/status.txt           # Permission denied, exit=1
+ 
+## ACL не работает но вот команды
 
 ## check-service.sh
 
