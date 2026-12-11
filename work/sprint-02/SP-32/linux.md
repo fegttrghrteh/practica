@@ -8,7 +8,7 @@
 | Субъект | Чтение | Запись | Вход в каталог |
 |---|---|---|---|
 | s2operator (владелец) | Разрешено | Разрешено | Разрешено |
-| s2guest (не в s2readers) | Отказ | Отказ | Разрешено |
+| s2guest (не в s2readers) | Разрешено | Отказ | Разрешено |
 | Члены s2readers | Разрешено | Отказ | Разрешено |
 
 ## Команды
@@ -40,4 +40,4 @@
 ## check-service.sh
 
     ./check-service.sh http://127.0.0.1:8080/status.txt   # OK: HTTP 200, exit=0
-    ./check-service.sh http://127.0.0.1:9999/              # ERROR: HTTP 000, exit=1
+    ./check-service.sh http://127.0.0.1:8080/nonexsistent # ERROR: HTTP 404, exit=1
